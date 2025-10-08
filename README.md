@@ -1,6 +1,6 @@
 # Harry Averkiadis
 
-📍 **Tilburg, Netherlands**  
+📍 **Athens, Greece**  
 📧 **[ch.averkiadis@gmail.com](mailto:ch.averkiadis@gmail.com)**  
 💼 **Data Scientist & Economist | MSc with Distinction in Data Science and Society | BSc in Economics**  
 🌐 **LinkedIn**: [linkedin.com/in/harrys-ave](https://www.linkedin.com/in/averkiadis/)  
@@ -8,13 +8,13 @@
 
 ---
 
-Welcome to my GitHub portfolio! I am a data scientist with a solid foundation in economics and advanced expertise in machine learning, deep learning, and business intelligence. With a blend of academic distinction and professional experience, my goal is to harness data-driven insights to address complex real-world problems.
+Welcome to my GitHub portfolio! I am a data scientist with a solid foundation in economics and advanced expertise in data engineering, machine learning, deep learning, and business intelligence. With a blend of academic distinction and professional experience, my goal is to harness data-driven insights to address complex real-world problems.
 
 ---
 
 ## 🔹 Professional Summary
 
-My background combines data science, business intelligence, and economic analysis, with hands-on experience in both corporate and regulatory environments. I excel in developing predictive models, crafting business insights, and building data-driven solutions that have a tangible impact on decision-making and strategic planning.
+My background combines data engineering, data science, business intelligence, and economic analysis, with hands-on experience in both corporate and regulatory environments. I excel in developing data pipelines, predictive models, crafting business insights, and building data-driven solutions that have a tangible impact on decision-making and strategic planning.
 
 
 ## 🔹 Core Skills and Technical Proficiency
@@ -52,7 +52,16 @@ Here’s an overview of the repositories featured in my portfolio:
 
 ## 📈 Work Experience
 
-### Product Marketing Analyst | Allianz Greece
+### Data/AI Scientist-Engineer | Incelligent
+**Jan 2025 – Present**
+
+- Delivered data engineering solutions in a multimillion-euro project for the Hellenic Electricity Distribution Network Operator (HEDNO), migrating and cleaning 40M+ records and building scalable pipelines with API-based data enrichment using Azure, Databricks, Spark, and ADF.
+- Utilized cloud and big data technologies to modernize and optimize critical infrastructure for one of the EU’s largest electricity distributors.
+- Developed Python-based features for Cosmote’s (OTE Group) geospatial software used to monitor and improve nationwide mobile signal quality, leveraging GitLab for version control and collaboration.
+- **Tech stack:** Microsoft Azure, Databricks, Azure Data Factory, Apache Spark, Python, SQL, GitLab.
+
+
+### Business Analyst | Allianz Greece
 **July 2021 - July 2023**
 
 - Conducted monthly data analysis to support strategic decisions, identifying trends that helped regain market leadership in the car insurance sector.
