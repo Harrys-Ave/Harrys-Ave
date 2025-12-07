@@ -55,7 +55,7 @@ Here’s an overview of the repositories featured in my portfolio:
 ### Data/AI Scientist-Engineer | Incelligent
 **Jan 2025 – Present**
 
-- Delivered data engineering solutions in a multimillion-euro project for the Hellenic Electricity Distribution Network Operator (HEDNO), migrating and cleaning 40M+ records and building scalable pipelines with API-based data enrichment using Azure, Databricks, Spark, and ADF.
+- Delivered data engineering solutions in a multimillion-euro project for the Hellenic Electricity Distribution Network Operator (HEDNO), migrating and cleaning 40M+ records and building scalable pipelines with internal and API-based data enrichment using Azure, Databricks, Spark, and ADF.
 - Utilized cloud and big data technologies to modernize and optimize critical infrastructure for one of the EU’s largest electricity distributors.
 - Developed Python-based features for Cosmote’s (OTE Group) geospatial software used to monitor and improve nationwide mobile signal quality, leveraging GitLab for version control and collaboration.
 - **Tech stack:** Microsoft Azure, Databricks, Azure Data Factory, Apache Spark, Python, SQL, GitLab.
