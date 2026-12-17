@@ -25,7 +25,7 @@ My background combines data engineering, data science, business intelligence, an
 - **DevOps & Tools**: Azure DevOps, Git, GitLab, Docker
 - **Databases**: PostgreSQL, MySQL, Redis
 - **Machine Learning**: scikit-learn, TensorFlow, Keras, PyTorch, pandas, NumPy, SHAP
-- **BI & Visualization**: Power BI, Qlik, Tableau, Pentaho
+- **BI & Visualization**: Power BI, Qlik
 - **Web**: Django
 - **NLP & Text Processing**: TFidf, Count Vectorizer, Hashing Vectorizer etc.
 
