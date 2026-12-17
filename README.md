@@ -40,18 +40,6 @@ Here’s an overview of the repositories featured in my portfolio:
 - **[Where to Watch](https://where2watch.eu/)**  
   Web app that shows where you can stream, rent or buy a movie or series in your country. Built with Django, external API integrations and Redis caching.
 
-### Data engineering & BI
-
-- **[Data Processing Pipeline with PySpark and PostgreSQL in Docker](https://github.com/Harrys-Ave/Data-Processing-Pipeline-with-PySpark-and-PostgreSQL-in-Docker/tree/main)**  
-  Pipeline that lands, normalizes and denormalizes data with PySpark and loads it into PostgreSQL, running in Docker.
-
-- **[Business Intelligence Project for CarCompany](https://github.com/Harrys-Ave/Business-Intelligence-Project)**  
-  Built a Data Warehouse (DW) for CarCompany to centralize data and monitor sales, performance metrics, and customer insights. The project includes an OLTP schema, ETL processes, star schema DW design, and visualization/reporting using Pentaho and MySQL.
-
-- **[Atlas Labs HR Analytics Dashboard](https://github.com/Harrys-Ave/AtlasLabs-HR-Analytics-PowerBI)**  
-  Developed an interactive HR Analytics dashboard in Power BI for Atlas Labs, a fictitious company, as part of DataCamp's HR Analytics case study. The report provides insights into hiring trends, diversity and inclusion, performance, and attrition, empowering HR stakeholders to make data-driven decisions.
-
-
 ### Machine learning
 
 - **[Earthquake Time Series Forecasting](https://github.com/Harrys-Ave/Earthquake-Time-Series-Forecasting-RNN)**  
@@ -63,6 +51,17 @@ Here’s an overview of the repositories featured in my portfolio:
 - **[Predicting the Publication Year of Scientific Papers](https://github.com/Harrys-Ave/Year-of-Publication-Prediction)**  
   Used machine learning and NLP methods to predict the publication year of scientific papers. This project involved extensive preprocessing, feature extraction with vectorizers, and model experimentation, achieving optimal results with Ridge Regression.
 
+### Data engineering & BI
+
+- **[Data Processing Pipeline with PySpark and PostgreSQL in Docker](https://github.com/Harrys-Ave/Data-Processing-Pipeline-with-PySpark-and-PostgreSQL-in-Docker/tree/main)**  
+  Pipeline that lands, normalizes and denormalizes data with PySpark and loads it into PostgreSQL, running in Docker.
+
+- **[Business Intelligence Project for CarCompany](https://github.com/Harrys-Ave/Business-Intelligence-Project)**  
+  Built a Data Warehouse (DW) for CarCompany to centralize data and monitor sales, performance metrics, and customer insights. The project includes an OLTP schema, ETL processes, star schema DW design, and visualization/reporting using Pentaho and MySQL.
+
+- **[Atlas Labs HR Analytics Dashboard](https://github.com/Harrys-Ave/AtlasLabs-HR-Analytics-PowerBI)**  
+  Developed an interactive HR Analytics dashboard in Power BI for Atlas Labs, a fictitious company, as part of DataCamp's HR Analytics case study. The report provides insights into hiring trends, diversity and inclusion, performance, and attrition, empowering HR stakeholders to make data-driven decisions.
+  
 ---
 
 ## 📈 Work Experience
