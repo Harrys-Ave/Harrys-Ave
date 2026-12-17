@@ -5,6 +5,7 @@
 💼 **Data Scientist & Economist | MSc with Distinction in Data Science and Society | BSc in Economics**  
 🌐 **LinkedIn**: [linkedin.com/in/harrys-ave](https://www.linkedin.com/in/averkiadis/)  
 🔗 **GitHub**: [github.com/Harrys-Ave](https://github.com/Harrys-Ave)  
+🌐 [where2watch.eu](https://where2watch.eu/), a live web app I built
 
 ---
 
@@ -19,10 +20,13 @@ My background combines data engineering, data science, business intelligence, an
 
 ## 🔹 Core Skills and Technical Proficiency
 
+- **Cloud & Data Engineering**: Azure (ADLS Gen2, Data Factory), Databricks, Delta Lake, Unity Catalog, Apache Spark (PySpark), Oracle GoldenGate (CDC), ETL pipelines, data modelling
 - **Languages**: Python, SQL, R
-- **Data Science & Machine Learning**: scikit-learn, pandas, NumPy, PySpark, TensorFlow, PyTorch, Keras, Keras Tuner, Seaborn, Matplotlib, SHAP
-- **Data Visualization & BI**: Qlik, Power BI, Tableau, Matplotlib, Pentaho Data Integration, Pentaho Report Designer
-- **Database & DW Design**: MySQL, MySQL Workbench, PostgreSQL, Data Warehousing, OLTP and DW schemas
+- **DevOps & Tools**: Azure DevOps, Git, GitLab, Docker
+- **Databases**: PostgreSQL, MySQL, Redis
+- **Machine Learning**: scikit-learn, TensorFlow, Keras, PyTorch, pandas, NumPy, SHAP
+- **BI & Visualization**: Power BI, Qlik, Tableau, Pentaho
+- **Web**: Django
 - **NLP & Text Processing**: TFidf, Count Vectorizer, Hashing Vectorizer etc.
 
 ---
@@ -31,33 +35,53 @@ My background combines data engineering, data science, business intelligence, an
 
 Here’s an overview of the repositories featured in my portfolio:
 
-- **[Earthquake Time Series Forecasting - RNN](https://github.com/Harrys-Ave/Earthquake-Time-Series-Forecasting-RNN)**  
-   Developed a forecasting model for significant earthquake events using Recurrent Neural Networks (RNNs) enhanced with Semivariogram Analysis to capture spatial dependencies. This project applied advanced deep learning and feature engineering techniques to tackle the complexity of seismic event prediction.
+### Live product
 
-- **[Predicting the Year of Publication for Scientific Papers](https://github.com/Harrys-Ave/Year-of-Publication-Prediction)**  
-   Used machine learning and NLP methods to predict the publication year of scientific papers. This project involved extensive preprocessing, feature extraction with vectorizers, and model experimentation, achieving optimal results with Ridge Regression.
+- **[Where to Watch](https://where2watch.eu/)**  
+  Web app that shows where you can stream, rent or buy a movie or series in your country. Built with Django, external API integrations and Redis caching.
 
-- **[Business Intelligence Project for CarCompany](https://github.com/Harrys-Ave/Business-Intelligence-Project)**  
-   Built a Data Warehouse (DW) for CarCompany to centralize data and monitor sales, performance metrics, and customer insights. The project includes an OLTP schema, ETL processes, star schema DW design, and visualization/reporting using Pentaho and MySQL.
-
-- **[Classifying Cancer Tissue Images Using CNNs](https://github.com/Harrys-Ave/Classifying-Cancer-Tissue-Images-Using-CNN)**  
-   Developed a deep learning model to classify lung and colon cancer tissue images. This project applied CNNs and transfer learning with VGG16, achieving high accuracy in multi-class classification, essential for medical diagnostics.
-
-- **[Atlas Labs HR Analytics Dashboard - Power BI](https://github.com/Harrys-Ave/AtlasLabs-HR-Analytics-PowerBI)**  
-   Developed an interactive HR Analytics dashboard in Power BI for Atlas Labs, a fictitious company, as part of DataCamp's HR Analytics case study. The report provides insights into hiring trends, diversity and inclusion, performance, and attrition, empowering HR stakeholders to make data-driven decisions.
+### Data engineering & BI
 
 - **[Data Processing Pipeline with PySpark and PostgreSQL in Docker](https://github.com/Harrys-Ave/Data-Processing-Pipeline-with-PySpark-and-PostgreSQL-in-Docker/tree/main)**  
-   Created a comprehensive data processing pipeline utilizing PySpark for data landing, normalization, and denormalization, integrated with PostgreSQL in a Docker environment. This project involves a series of scripts handling data import, transformation, and denormalization, demonstrating effective data pipeline management.
+  Pipeline that lands, normalizes and denormalizes data with PySpark and loads it into PostgreSQL, running in Docker.
+
+- **[Business Intelligence Project for CarCompany](https://github.com/Harrys-Ave/Business-Intelligence-Project)**  
+  Built a Data Warehouse (DW) for CarCompany to centralize data and monitor sales, performance metrics, and customer insights. The project includes an OLTP schema, ETL processes, star schema DW design, and visualization/reporting using Pentaho and MySQL.
+
+- **[Atlas Labs HR Analytics Dashboard](https://github.com/Harrys-Ave/AtlasLabs-HR-Analytics-PowerBI)**  
+  Developed an interactive HR Analytics dashboard in Power BI for Atlas Labs, a fictitious company, as part of DataCamp's HR Analytics case study. The report provides insights into hiring trends, diversity and inclusion, performance, and attrition, empowering HR stakeholders to make data-driven decisions.
+
+
+### Machine learning
+
+- **[Earthquake Time Series Forecasting](https://github.com/Harrys-Ave/Earthquake-Time-Series-Forecasting-RNN)**  
+  Developed a forecasting model for significant earthquake events using Recurrent Neural Networks (RNNs) enhanced with Semivariogram Analysis to capture spatial dependencies. This project applied advanced deep learning and feature engineering techniques to tackle the complexity of seismic event prediction.
+
+- **[Cancer Tissue Image Classification](https://github.com/Harrys-Ave/Classifying-Cancer-Tissue-Images-Using-CNN)**  
+  Developed a deep learning model to classify lung and colon cancer tissue images. This project applied CNNs and transfer learning with VGG16, achieving high accuracy in multi-class classification, essential for medical diagnostics.
+
+- **[Predicting the Publication Year of Scientific Papers](https://github.com/Harrys-Ave/Year-of-Publication-Prediction)**  
+  Used machine learning and NLP methods to predict the publication year of scientific papers. This project involved extensive preprocessing, feature extraction with vectorizers, and model experimentation, achieving optimal results with Ridge Regression.
+
 ---
 
 ## 📈 Work Experience
 
-### Data/AI Scientist-Engineer | Incelligent
-**Jan 2025 – Present**
+### Data Engineer | Grant Thornton
+**Sep 2026 – Present**
 
-- Delivered data engineering solutions in a multimillion-euro project for the Hellenic Electricity Distribution Network Operator (HEDNO), migrating and cleaning 40M+ records and building scalable pipelines with internal and API-based data enrichment using Azure, Databricks, Spark, and ADF.
-- Utilized cloud and big data technologies to modernize and optimize critical infrastructure for one of the EU’s largest electricity distributors.
-- Developed Python-based features for Cosmote’s (OTE Group) geospatial software used to monitor and improve nationwide mobile signal quality, leveraging GitLab for version control and collaboration.
+- Extend and operate an enterprise Azure Databricks lakehouse for a large public-sector organisation, spanning 1,300+ source tables.
+- Onboard tables to a metadata-driven ETL framework on a medallion architecture, using Oracle GoldenGate CDC and full snapshots.
+- Apply GDPR-compliant pseudonymisation to sensitive data through hashing and deterministic encryption.
+- Developed Python tools that automate configuration generation, validation and promotion across DEV, UAT and PROD.
+- **Tech stack:** Microsoft Azure (ADLS Gen2), Azure Databricks, Delta Lake, Unity Catalog, Apache Spark (PySpark), Python, SQL, Oracle GoldenGate (CDC), Azure DevOps (Repos, Pipelines), Git.
+
+### Data/AI Scientist-Engineer | Incelligent
+**Jan 2025 – Aug 2026**
+
+- Delivered data engineering solutions for PPC Group across two digital transformation projects, migrating, cleaning and harmonizing 50M+ records.
+- Designed reusable Python modules in Databricks for cleaning, fuzzy matching and similarity-based grouping for one of the EU's largest electricity distributors.
+- Worked closely with client stakeholders on both projects to understand business requirements and make sure technical outputs supported real operational and strategic needs.
 - **Tech stack:** Microsoft Azure, Databricks, Azure Data Factory, Apache Spark, Python, SQL, GitLab.
 
 
@@ -65,7 +89,7 @@ Here’s an overview of the repositories featured in my portfolio:
 **July 2021 - July 2023**
 
 - Conducted monthly data analysis to support strategic decisions, identifying trends that helped regain market leadership in the car insurance sector.
-- Designed and launched new products in collaboration with cross-functional teams, using Qlik and Tableau for business intelligence and data-driven insights.
+- Designed and launched new products in collaboration with cross-functional teams, using Qlik and Power Bi for business intelligence and data-driven insights.
 - Leveraged data analysis for performance tracking across product lifecycles, directly impacting market strategy and operational efficiency.
 
 ### Economist Intern | Hellenic Competition Commission
